@@ -14,6 +14,11 @@ return new class extends Migration
         Schema::create('products', function (Blueprint $table) {
             $table->id();
             $table->timestamps();
+            $table->string('name', 100);
+            $table->string('image', 350);
+            $table->decimal('price', 10, 2);
+            $table->string('description', 200);
+            $table->integer('count');
         });
     }
 
